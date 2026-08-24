@@ -1,9 +1,13 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MacCut 使用帮助</title><link rel="stylesheet" href="style.css"></head>
-<body><main class="document"><a href="index.html">← MacCut</a><h1>使用帮助</h1>
-  <h2>无法截图或一直提示权限</h2><p>打开“系统设置 → 隐私与安全性 → 屏幕与系统音频录制”，开启 MacCut。首次授权后请完全退出并重新打开 MacCut。</p>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pinloom 使用帮助</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="document"><a href="index.html">← Pinloom</a><h1>使用帮助</h1>
+  <h2>无法截图或一直提示权限</h2><p>打开“系统设置 → 隐私与安全性 → 屏幕与系统音频录制”，开启 Pinloom。首次授权后请完全退出并重新打开 Pinloom。</p>
   <h2>滚动长截图</h2><p>只框选真正滚动的内容区域，开始后在原应用中缓慢向下滚动，并让相邻画面保留可见重叠。避免框入视频、动画广告或大面积固定侧栏。滚动完成后点击“完成”。</p>
-  <h2>找回鼠标穿透的贴图</h2><p>从 MacCut 菜单栏菜单选择“恢复贴图交互”。选中贴图后按 Esc 可关闭该贴图。</p>
+  <h2>剪贴板历史</h2><p>先在菜单或设置中开启“记录剪贴板历史”。按 ⌥V 打开历史，用上下方向键选择。历史仅保留于当前 Pinloom 会话，退出后自动清除；若 ⌥V 与字符输入或其他软件冲突，可在设置中修改。macOS 15.0–15.1 会兼容性回退为 ⌃⌥V。</p>
+  <h3>本地 / Developer ID 非沙盒版</h3><p>按回车确认后，Pinloom 会先把所选内容复制到系统剪贴板，再默认向打开历史面板前使用的应用发送一次 ⌘V。首次尝试自动粘贴时，macOS 会请求事件发布权限，并在“系统设置 → 隐私与安全性 → 辅助功能”中显示 Pinloom；此权限只用于用户明确触发的这一次粘贴，不用于监听键盘输入。按 Shift + 回车可只复制、不发送 ⌘V。</p>
+  <p>如果未授予或撤销了辅助功能权限、目标位置不是可编辑输入区，或目标应用没有接受粘贴命令，Pinloom 会自动降级为只复制。所选内容仍保留在系统剪贴板中，请点选目标输入位置后手动按 ⌘V。授权后若仍未自动粘贴，请确认 Pinloom 已在“辅助功能”列表中开启，再重新选择一次记录；Pinloom 不会在后台延迟或重复发送粘贴命令。</p>
+  <h3>Mac App Store 沙盒版</h3><p>确认记录后只会复制到系统剪贴板。该版本不会请求辅助功能权限，也不会注入或模拟 ⌘V；请回到目标应用后手动按 ⌘V 粘贴。</p>
+  <h2>找回鼠标穿透的贴图</h2><p>从 Pinloom 菜单栏菜单选择“恢复贴图交互”。选中贴图后按 Esc 可关闭该贴图。</p>
   <h2>反馈问题</h2><p>请在 <a href="https://github.com/huabei210/maccut-support/issues">GitHub Issues</a> 提交问题，并附上 macOS 版本、操作步骤和可公开的截图。请勿上传包含隐私的信息。</p>
 </main></body></html>
