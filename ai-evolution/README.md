@@ -22,22 +22,8 @@ https://huabei210.github.io/maccut-support/ai-evolution/
 - `Home` / `End`：首页 / 末页
 - 手机端：左右滑动翻页；内容较长的页面可上下滚动
 
-## 本地运行
+## 源码
 
-直接打开 `index.html`，或在当前目录运行：
+完整、可直接编辑的 `index.html`、`styles.css`、`app.js` 已打包在本次交付的 ZIP 中。
 
-```bash
-python3 -m http.server 8000
-```
-
-然后访问 `http://localhost:8000/`。
-
-## 文件结构
-
-- `index.html`：页面内容
-- `styles.css`：视觉、3D 和响应式样式
-- `app.js`：翻页、总览、讲者提示、概率实验和粒子动画
-
-资料来源已列在演示第 19 页。内容更新时间：2026-08。
-
-> GitHub Pages 部署目录使用 gzip + Base64 分片，共 7 个载荷文件；浏览器加载后还原为单文件演示。
+GitHub Pages 目录采用 gzip + Base64 的 4 段载荷部署，浏览器打开后自动还原完整演示。资料来源已列在演示第 19 页，内容更新时间为 2026-08。
