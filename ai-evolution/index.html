@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070711" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%23070711%27/%3E%3Crect x=%274%27 y=%274%27 width=%2756%27 height=%2756%27 rx=%2714%27 fill=%27none%27 stroke=%27%2368f6ff%27 stroke-width=%272%27/%3E%3Ctext x=%2732%27 y=%2741%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2726%27 font-weight=%27700%27 fill=%27%2368f6ff%27%3EAI%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="AI 发展：从概率模型、Token、Transformer，到智能体与 AI 客户端。" />
+  <title>AI 发展：正在载入演示…</title>
+  <style>
+    html,body{height:100%;margin:0;background:#070711;color:#f6f7ff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+    body{display:grid;place-items:center;overflow:hidden}
+    .loader{text-align:center}.ring{width:58px;height:58px;margin:0 auto 20px;border:2px solid rgba(255,255,255,.12);border-top-color:#68f6ff;border-radius:50%;animation:spin .8s linear infinite;box-shadow:0 0 28px rgba(104,246,255,.15)}
+    b{display:block;font-size:18px}span{display:block;margin-top:8px;color:#8d91aa;font-size:12px}@keyframes spin{to{transform:rotate(360deg)}}
+  </style>
+</head>
+<body>
+  <div class="loader"><div class="ring"></div><b>正在载入 AI 交互演示</b><span>首次打开约需一瞬间</span></div>
+  <noscript>本演示需要启用 JavaScript。</noscript>
+  <script>
+  (async()=>{
+    try {
+      if (!('DecompressionStream' in window)) throw new Error('当前浏览器版本过旧，请使用新版 Chrome、Edge、Firefox 或 Safari。');
+      const names=['payload-01.txt', 'payload-02.txt', 'payload-03.txt', 'payload-04.txt', 'payload-05.txt', 'payload-06.txt', 'payload-07.txt'];
+      const parts=await Promise.all(names.map(async name=>{const r=await fetch(name,{cache:'force-cache'});if(!r.ok)throw new Error('资源载入失败：'+name);return r.text();}));
+      const raw=atob(parts.join('').replace(/\s/g,''));
+      const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));
+      const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+      const page=await new Response(stream).text();
+      document.open();document.write(page);document.close();
+    } catch (error) {
+      document.body.innerHTML='<div class="loader"><b>演示载入失败</b><span>'+String(error.message||error)+'</span></div>';
+      console.error(error);
+    }
+  })();
+  </script>
+</body>
+</html>
